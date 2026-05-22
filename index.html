@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            /* Latar belakang gradasi modern */
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            padding: 35px 30px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #764ba2;
+            margin-bottom: 20px;
+        }
+
+        .name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .job {
+            font-size: 15px;
+            color: #667eea;
+            font-weight: 600;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .bio {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .social-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+            color: #fff;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: bold;
+            /* Transisi halus saat di-hover */
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Warna khusus untuk Instagram */
+        .btn-instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+
+        /* Warna khusus untuk TikTok */
+        .btn-tiktok {
+            background-color: #010101;
+        }
+
+        /* Efek Pop-Up saat Mouse Hover */
+        .btn:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="Apa.png" alt="Foto Profil" class="profile-img">
+        
+        <div class="name">Made Nando Kresna</div>
+        <div class="job">Content Creator / Developer</div>
+        
+        <p class="bio">
+           Halo! Saya adalah seorang profesional yang tertarik dengan desain. Suka belajar hal baru dan berbagi pengalaman melalui kode.
+        </p>
+        
+        <div class="social-links">
+            <a href="https://www.instagram.com/nanaja_0608?igsh=aHdnYWYzY3BlcXY4" class="btn btn-instagram" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@nanaja_0608?is_from_webapp=1&sender_device=pc" class="btn btn-tiktok" target="_blank">TikTok</a>
+        </div>
+    </div>
+
+</body>
+</html>
